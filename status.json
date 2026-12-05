@@ -1,0 +1,1349 @@
+{
+ "schema": 1,
+ "generated": "2026-12-05T18:02:56Z",
+ "generated_epoch": 1796493776,
+ "source": "https://github.com/Nemo-010/mirror-archlinux",
+ "site_url": "https://nemo-010.github.io/mirror-archlinux/",
+ "registry": "ghcr.io",
+ "namespace": "nemo-010/mirror-archlinux",
+ "worker_url": "https://ghcr.mirror.archlinux.pkgforge.dev",
+ "sync": {
+  "workflow": ".github/workflows/sync.yml",
+  "interval_minutes": 180,
+  "tolerance_days": 3
+ },
+ "summary": {
+  "targets": 21,
+  "promoted": 15,
+  "current": 11,
+  "measured": 15,
+  "mirror_unread": 0,
+  "upstream_files": 72754,
+  "upstream_bytes": 397217605683,
+  "mirrored_files": 62224,
+  "mirrored_bytes": 326432840358,
+  "coverage_files": 0.8552656898589768,
+  "coverage_bytes": 0.8217985197224872,
+  "oldest_age_seconds": 2462957,
+  "newest_age_seconds": 434,
+  "last_synced": "2026-12-05T18:00:35Z"
+ },
+ "worker": {
+  "probed": true,
+  "ok": false,
+  "probes": 36,
+  "failures": 6,
+  "failed_runs": 567,
+  "failing_since": "2026-10-15T09:27:18Z",
+  "failing_seconds": 4437338,
+  "down": true,
+  "down_after": {
+   "runs": 2,
+   "seconds": 3000
+  },
+  "median_seconds": 0.257338
+ },
+ "ghcr": {
+  "median_manifest_seconds": 0.135538
+ },
+ "targets": [
+  {
+   "target": "aarch64-alarm",
+   "arch": "aarch64",
+   "repo": "alarm",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/aarch64/alarm",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/aarch64/alarm",
+    "sha256": "ac3a353b47aa88eaca4a574e69bf5d842e1cbf149e35321fb74642fc6928b8fa",
+    "files": 75,
+    "bytes": 144491200,
+    "newest_builddate": 1796472181,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.136381,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:38:51Z",
+    "run": "47542943388",
+    "db_sha256": "ac3a353b47aa88eaca4a574e69bf5d842e1cbf149e35321fb74642fc6928b8fa",
+    "files": 75,
+    "bytes": 144491200,
+    "newest_builddate": 1796472181
+   },
+   "current": true,
+   "coverage": {
+    "files": 75,
+    "of_files": 75,
+    "ratio_files": 1,
+    "bytes": 144491200,
+    "of_bytes": 144491200,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/alarm/alarm.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.300683,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/alarm/aml-libs-c2-r9.296f39b-1-aarch64.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.181325,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "aarch64-aur",
+   "arch": "aarch64",
+   "repo": "aur",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/aarch64/aur",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/aarch64/aur",
+    "sha256": "22edeefb28fca2576213caae657e5e5819a05302de93ab6f5916ca6d75dfe4cc",
+    "files": 12,
+    "bytes": 10993068,
+    "newest_builddate": 1794436450,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.139492,
+    "fetched": "2026-11-12T16:15:49Z",
+    "created": "2026-11-12T16:17:58Z",
+    "run": "43256713697",
+    "db_sha256": "22edeefb28fca2576213caae657e5e5819a05302de93ab6f5916ca6d75dfe4cc",
+    "files": 12,
+    "bytes": 10993068,
+    "newest_builddate": 1794436450
+   },
+   "current": true,
+   "coverage": {
+    "files": 12,
+    "of_files": 12,
+    "ratio_files": 1,
+    "bytes": 10993068,
+    "of_bytes": 10993068,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 1993627,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/aur/aur.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.297448,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/aur/autojump-rs-git-0.5.1.r14.g65abf11-4-any.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.215623,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "aarch64-core",
+   "arch": "aarch64",
+   "repo": "core",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/aarch64/core",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/aarch64/core",
+    "sha256": "eb7be1a8f6d78097e2ab00cdaea9a1d656757448ca8ba11a280cd96c6521b782",
+    "files": 314,
+    "bytes": 1602487212,
+    "newest_builddate": 1796483554,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.130481,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:38:57Z",
+    "run": "47542943388",
+    "db_sha256": "070fe497cb49a7dc8fec80cd1b7a7479a4d1ea03ce3f33e196880d44e71b38d8",
+    "files": 314,
+    "bytes": 1602377320,
+    "newest_builddate": 1796481749
+   },
+   "current": false,
+   "coverage": {
+    "files": 310,
+    "of_files": 314,
+    "ratio_files": 0.9872611464968153,
+    "bytes": 1598596468,
+    "of_bytes": 1602487212,
+    "ratio_bytes": 0.9975720592521021,
+    "missing": 4,
+    "missing_names": [
+     "archlinux-keyring-20261204-1-any.pkg.tar.xz",
+     "flex-2.7.15-1-aarch64.pkg.tar.xz",
+     "voa-verifiers-arch-20261204-1-any.pkg.tar.xz",
+     "xz-5.8.5-1-aarch64.pkg.tar.xz"
+    ]
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 1805,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/core/core.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.283583,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/core/acl-2.4.0-1-aarch64.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.1943,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "aarch64-extra",
+   "arch": "aarch64",
+   "repo": "extra",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/aarch64/extra",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/aarch64/extra",
+    "sha256": "a3d9a13702e85b9ad4335878274034c5d7cec7b1f95d595ba69c37a26a8488eb",
+    "files": 13255,
+    "bytes": 59890415332,
+    "newest_builddate": 1796493117,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.140268,
+    "fetched": "2026-11-08T10:14:15Z",
+    "created": "2026-11-08T10:16:18Z",
+    "run": "42470558965",
+    "db_sha256": "a9526a2884443ebc89bfcd5ea9a9e99fac3dd65d0c58182d8f9b1f376f1877cb",
+    "files": 13169,
+    "bytes": 58490341956,
+    "newest_builddate": 1794129703
+   },
+   "current": false,
+   "coverage": {
+    "files": 9656,
+    "of_files": 13255,
+    "ratio_files": 0.7284798189362505,
+    "bytes": 32397296432,
+    "of_bytes": 59890415332,
+    "ratio_bytes": 0.540942924713528,
+    "missing": 3599,
+    "missing_names": [
+     "389-ds-base-3.4.1-1-aarch64.pkg.tar.xz",
+     "7zip-26.06-1-aarch64.pkg.tar.xz",
+     "abuild-3.18.0-2-aarch64.pkg.tar.xz",
+     "accerciser-3.50.0-1-any.pkg.tar.xz",
+     "acme-redirect-0.8.2-1-aarch64.pkg.tar.xz",
+     "acme.sh-3.1.7-1-any.pkg.tar.xz",
+     "acpica-20260930-2-aarch64.pkg.tar.xz",
+     "act-0.2.99-1-aarch64.pkg.tar.xz",
+     "ada-4.1.1-1-aarch64.pkg.tar.xz",
+     "adbtop-0.2.0-1-aarch64.pkg.tar.xz",
+     "adguardhome-1:1.0.1-1-aarch64.pkg.tar.xz",
+     "afl++-5.03c-1-aarch64.pkg.tar.xz",
+     "afl-utils-1.35a-5-any.pkg.tar.xz",
+     "age-1.4.0-1-aarch64.pkg.tar.xz",
+     "age-plugin-tpm-1.0.1-3-aarch64.pkg.tar.xz",
+     "age-plugin-yubikey-0.6.0-1-aarch64.pkg.tar.xz",
+     "aircrack-ng-1.7-8-aarch64.pkg.tar.xz",
+     "algernon-1.18.1-1-aarch64.pkg.tar.xz",
+     "algol68g-3.14.0-1-aarch64.pkg.tar.xz",
+     "algol68g-doc-3.14.0-1-aarch64.pkg.tar.xz"
+    ]
+   },
+   "age_seconds": 2360921,
+   "lag_seconds": 2363414,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/extra/extra.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.253058,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/aarch64/extra/389-ds-base-3.3.1-1-aarch64.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.148756,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "armv7h-alarm",
+   "arch": "armv7h",
+   "repo": "alarm",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/armv7h/alarm",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/armv7h/alarm",
+    "sha256": "e151452bb00f9297fd8ac5133a483a1ff80308d20ccd9566cb8c900f2a6a700b",
+    "files": 125,
+    "bytes": 193086632,
+    "newest_builddate": 1796472955,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.140778,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:39:03Z",
+    "run": "47542943388",
+    "db_sha256": "e151452bb00f9297fd8ac5133a483a1ff80308d20ccd9566cb8c900f2a6a700b",
+    "files": 125,
+    "bytes": 193086632,
+    "newest_builddate": 1796472955
+   },
+   "current": true,
+   "coverage": {
+    "files": 125,
+    "of_files": 125,
+    "ratio_files": 1,
+    "bytes": 193086632,
+    "of_bytes": 193086632,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/alarm/alarm.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.303311,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/alarm/aml-libs-c1-r11.820b12a-5-armv7h.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.161135,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "armv7h-aur",
+   "arch": "armv7h",
+   "repo": "aur",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/armv7h/aur",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/armv7h/aur",
+    "sha256": "25389fcb2b623f95ecfaf9cef9bc312bd82b3ce9f941482005b63f3a26d32370",
+    "files": 11,
+    "bytes": 10667812,
+    "newest_builddate": 1794474147,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.140802,
+    "fetched": "2026-11-14T22:19:38Z",
+    "created": "2026-11-14T22:21:16Z",
+    "run": "43647477180",
+    "db_sha256": "25389fcb2b623f95ecfaf9cef9bc312bd82b3ce9f941482005b63f3a26d32370",
+    "files": 11,
+    "bytes": 10667812,
+    "newest_builddate": 1794474147
+   },
+   "current": true,
+   "coverage": {
+    "files": 11,
+    "of_files": 11,
+    "ratio_files": 1,
+    "bytes": 10667812,
+    "of_bytes": 10667812,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 1798998,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/aur/aur.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.233487,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/aur/arm-mem-git-39.b48ea15-1-armv7h.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.276947,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "armv7h-core",
+   "arch": "armv7h",
+   "repo": "core",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/armv7h/core",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/armv7h/core",
+    "sha256": "df90f1b0337564dd601cc1d66b2f4139537bbb6d6be36b6d25edd9f7b232bace",
+    "files": 326,
+    "bytes": 1641946296,
+    "newest_builddate": 1796483261,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.132652,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:40:52Z",
+    "run": "47542943388",
+    "db_sha256": "df90f1b0337564dd601cc1d66b2f4139537bbb6d6be36b6d25edd9f7b232bace",
+    "files": 326,
+    "bytes": 1641946296,
+    "newest_builddate": 1796483261
+   },
+   "current": true,
+   "coverage": {
+    "files": 326,
+    "of_files": 326,
+    "ratio_files": 1,
+    "bytes": 1641946296,
+    "of_bytes": 1641946296,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/core/core.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.265464,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/core/acl-2.4.0-1-armv7h.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.17989,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "armv7h-extra",
+   "arch": "armv7h",
+   "repo": "extra",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/armv7h/extra",
+   "upstream": {
+    "ok": true,
+    "server": "https://fl.us.mirror.archlinuxarm.org/armv7h/extra",
+    "sha256": "183c8b84bd92ed2b0a975d8e04bd0ea8ad268f11669dccb0cdfa043e6e39a453",
+    "files": 12804,
+    "bytes": 46922809276,
+    "newest_builddate": 1796486354,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.142091,
+    "fetched": "2026-11-07T05:53:39Z",
+    "created": "2026-11-07T05:56:04Z",
+    "run": "42344613330",
+    "db_sha256": "33d486d7525de22bb84ae0fec6388ed798b7abf6c82d8621597d6a1add6d6a1d",
+    "files": 12707,
+    "bytes": 46266429060,
+    "newest_builddate": 1794025299
+   },
+   "current": false,
+   "coverage": {
+    "files": 9642,
+    "of_files": 12804,
+    "ratio_files": 0.753045923149016,
+    "bytes": 30986107764,
+    "of_bytes": 46922809276,
+    "ratio_bytes": 0.6603634403417683,
+    "missing": 3162,
+    "missing_names": [
+     "4ti2-1.6.16-1-armv7h.pkg.tar.xz",
+     "7zip-26.06-1-armv7h.pkg.tar.xz",
+     "abuild-3.18.0-2-armv7h.pkg.tar.xz",
+     "accerciser-3.50.0-1-any.pkg.tar.xz",
+     "acme-redirect-0.8.2-1-armv7h.pkg.tar.xz",
+     "acme.sh-3.1.7-1-any.pkg.tar.xz",
+     "acpica-20260930-2-armv7h.pkg.tar.xz",
+     "act-0.2.99-1-armv7h.pkg.tar.xz",
+     "ada-4.1.1-1-armv7h.pkg.tar.xz",
+     "adguardhome-1:1.0.1-1-armv7h.pkg.tar.xz",
+     "afl++-5.03c-1-armv7h.pkg.tar.xz",
+     "afl-utils-1.35a-5-any.pkg.tar.xz",
+     "age-1.4.0-1-armv7h.pkg.tar.xz",
+     "age-plugin-tpm-1.0.1-3-armv7h.pkg.tar.xz",
+     "age-plugin-yubikey-0.6.0-1-armv7h.pkg.tar.xz",
+     "aircrack-ng-1.7-8-armv7h.pkg.tar.xz",
+     "algernon-1.18.1-1-armv7h.pkg.tar.xz",
+     "algol68g-3.14.0-1-armv7h.pkg.tar.xz",
+     "algol68g-doc-3.14.0-1-armv7h.pkg.tar.xz",
+     "aliyun-cli-3.5.3-2-armv7h.pkg.tar.xz"
+    ]
+   },
+   "age_seconds": 2462957,
+   "lag_seconds": 2461055,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/extra/extra.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.260459,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/armv7h/extra/389-ds-base-2.4.1-2-armv7h.pkg.tar.xz",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.253253,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "loong64-core",
+   "arch": "loong64",
+   "repo": "core",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/loong64/core",
+   "upstream": {
+    "ok": true,
+    "server": "https://loongarchlinux.lcpu.dev/loongarch/archlinux/core/os/loong64",
+    "sha256": "425c4ab69831e210b5bb7fd52383985418ebff1b7ad6ea93694787a957fd3254",
+    "files": 296,
+    "bytes": 1927019823,
+    "newest_builddate": 1796313606,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.130306,
+    "fetched": "2026-12-04T04:10:06Z",
+    "created": "2026-12-04T04:12:18Z",
+    "run": "47264512877",
+    "db_sha256": "425c4ab69831e210b5bb7fd52383985418ebff1b7ad6ea93694787a957fd3254",
+    "files": 296,
+    "bytes": 1927019823,
+    "newest_builddate": 1796313606
+   },
+   "current": true,
+   "coverage": {
+    "files": 296,
+    "of_files": 296,
+    "ratio_files": 1,
+    "bytes": 1927019823,
+    "of_bytes": 1927019823,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 136370,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/loong64/core/core.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.270932,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/loong64/core/acl-2.4.0-1-loong64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.279665,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "loong64-extra",
+   "arch": "loong64",
+   "repo": "extra",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/loong64/extra",
+   "upstream": {
+    "ok": true,
+    "server": "https://loongarchlinux.lcpu.dev/loongarch/archlinux/extra/os/loong64",
+    "sha256": "2a13411f7dcb55b0d605ff88f5b09b3f96e2659c81077018c6ddbf33b8ce5d99",
+    "files": 14415,
+    "bytes": 78895492136,
+    "newest_builddate": 1796441906,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.156573,
+    "fetched": "2026-11-15T11:30:55Z",
+    "created": "2026-11-15T12:05:03Z",
+    "run": "43709272912",
+    "db_sha256": "4a3caf821c6eb01c4ee0b6359f202fec5c2c8d5f8d0a406c3c1dfe7c95a50be0",
+    "files": 14346,
+    "bytes": 79653301298,
+    "newest_builddate": 1794735336
+   },
+   "current": false,
+   "coverage": {
+    "files": 10650,
+    "of_files": 14415,
+    "ratio_files": 0.7388137356919875,
+    "bytes": 51544437967,
+    "of_bytes": 78895492136,
+    "ratio_bytes": 0.6533255141896793,
+    "missing": 3765,
+    "missing_names": [
+     "0ad-0.28.0-3-loong64.pkg.tar.zst",
+     "389-ds-base-3.4.1-1-loong64.pkg.tar.zst",
+     "abuild-3.18.0-2-loong64.pkg.tar.zst",
+     "accerciser-3.50.0-1-any.pkg.tar.zst",
+     "acme-redirect-0.8.2-1-loong64.pkg.tar.zst",
+     "acme.sh-3.1.7-1-any.pkg.tar.zst",
+     "acpi_call-1.2.2-403-loong64.pkg.tar.zst",
+     "acpi_call-lts-1.2.2-384-loong64.pkg.tar.zst",
+     "act-0.2.99-1-loong64.pkg.tar.zst",
+     "ada-4.1.1-1-loong64.pkg.tar.zst",
+     "adbtop-0.2.0-1-loong64.pkg.tar.zst",
+     "adguardhome-1:1.0.1-1-loong64.pkg.tar.zst",
+     "aegisub-3.5.1-1-loong64.pkg.tar.zst",
+     "agda-2.8.0.2-40-loong64.pkg.tar.zst",
+     "agda-stdlib-2.4.1-1-loong64.pkg.tar.zst",
+     "age-1.4.0-1-loong64.pkg.tar.zst",
+     "age-plugin-yubikey-0.6.0-1-loong64.pkg.tar.zst",
+     "algernon-1.18.1-1-loong64.pkg.tar.zst",
+     "algol68g-3.14.0-1-loong64.pkg.tar.zst",
+     "algol68g-doc-3.14.0-1-loong64.pkg.tar.zst"
+    ]
+   },
+   "age_seconds": 1751521,
+   "lag_seconds": 1706570,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/loong64/extra/extra.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.237206,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/loong64/extra/0ad-data-0.28.0-1-any.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.242016,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "powerpc-base",
+   "arch": "powerpc",
+   "repo": "base",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc/base",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/powerpc",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.085145,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc/base/base.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.266035,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "powerpc-base-any",
+   "arch": "powerpc",
+   "repo": "base-any",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc/base-any",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/any",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base-any.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.081966,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc/base-any/base-any.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.252201,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "powerpc64-base",
+   "arch": "powerpc64",
+   "repo": "base",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc64/base",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/powerpc64",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.087995,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc64/base/base.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.285124,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "powerpc64-base-any",
+   "arch": "powerpc64",
+   "repo": "base-any",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc64/base-any",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/any",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base-any.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.082807,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc64/base-any/base-any.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.345064,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "powerpc64le-base",
+   "arch": "powerpc64le",
+   "repo": "base",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc64le/base",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/powerpc64le",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.081791,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc64le/base/base.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.284267,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "powerpc64le-base-any",
+   "arch": "powerpc64le",
+   "repo": "base-any",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/powerpc64le/base-any",
+   "upstream": {
+    "ok": false,
+    "server": null,
+    "sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null,
+    "tried": [
+     {
+      "server": "https://repo.archlinuxpower.org/base/any",
+      "result": "HTTP 403"
+     }
+    ],
+    "error": "no db_server answered 200 for base-any.db"
+   },
+   "mirror": {
+    "state": "absent",
+    "error": null,
+    "manifest_code": 404,
+    "manifest_seconds": 0.085378,
+    "fetched": null,
+    "created": null,
+    "run": null,
+    "db_sha256": null,
+    "files": null,
+    "bytes": null,
+    "newest_builddate": null
+   },
+   "current": null,
+   "coverage": null,
+   "age_seconds": null,
+   "lag_seconds": null,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/powerpc64le/base-any/base-any.db",
+     "code": 302,
+     "expect": 404,
+     "seconds": 0.304979,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": false,
+     "error": "HTTP 302, expected 404"
+    },
+    "package": null
+   }
+  },
+  {
+   "target": "riscv64-core",
+   "arch": "riscv64",
+   "repo": "core",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/riscv64/core",
+   "upstream": {
+    "ok": true,
+    "server": "https://riscv.mirror.pkgbuild.com/repo/core",
+    "sha256": "48603087044ca57be5003c1486678d450b385cd91774802e17faba6139e6ef1b",
+    "files": 295,
+    "bytes": 2146349257,
+    "newest_builddate": 1796487259,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.144292,
+    "fetched": "2026-12-05T17:55:42Z",
+    "created": "2026-12-05T17:58:14Z",
+    "run": "47550650360",
+    "db_sha256": "48603087044ca57be5003c1486678d450b385cd91774802e17faba6139e6ef1b",
+    "files": 295,
+    "bytes": 2146349257,
+    "newest_builddate": 1796487259
+   },
+   "current": true,
+   "coverage": {
+    "files": 295,
+    "of_files": 295,
+    "ratio_files": 1,
+    "bytes": 2146349257,
+    "of_bytes": 2146349257,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 434,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/riscv64/core/core.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.300571,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/riscv64/core/acl-2.4.0-1-riscv64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.137525,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "riscv64-extra",
+   "arch": "riscv64",
+   "repo": "extra",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/riscv64/extra",
+   "upstream": {
+    "ok": true,
+    "server": "https://riscv.mirror.pkgbuild.com/repo/extra",
+    "sha256": "d75198bd2c4471b388eb4e8b34b52f4b943927aa8fcd9472f4f83f50d4141c11",
+    "files": 15025,
+    "bytes": 89080270133,
+    "newest_builddate": 1796487236,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.132743,
+    "fetched": "2026-12-05T17:55:42Z",
+    "created": "2026-12-05T17:58:26Z",
+    "run": "47550650360",
+    "db_sha256": "d75198bd2c4471b388eb4e8b34b52f4b943927aa8fcd9472f4f83f50d4141c11",
+    "files": 15025,
+    "bytes": 89080270133,
+    "newest_builddate": 1796487236
+   },
+   "current": true,
+   "coverage": {
+    "files": 15025,
+    "of_files": 15025,
+    "ratio_files": 1,
+    "bytes": 89080270133,
+    "of_bytes": 89080270133,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 434,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/riscv64/extra/extra.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.300307,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/riscv64/extra/0ad-0.28.0-3-riscv64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.132521,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "x86_64-core",
+   "arch": "x86_64",
+   "repo": "core",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/x86_64/core",
+   "upstream": {
+    "ok": true,
+    "server": "https://geo.mirror.pkgbuild.com/core/os/x86_64",
+    "sha256": "7dcca7d469ecdc3e69670f110982d9e93222fdf379e008ec9c1c2b24a376c0a5",
+    "files": 300,
+    "bytes": 2003361346,
+    "newest_builddate": 1796414028,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.138386,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:43:28Z",
+    "run": "47542943388",
+    "db_sha256": "7dcca7d469ecdc3e69670f110982d9e93222fdf379e008ec9c1c2b24a376c0a5",
+    "files": 300,
+    "bytes": 2003361346,
+    "newest_builddate": 1796414028
+   },
+   "current": true,
+   "coverage": {
+    "files": 300,
+    "of_files": 300,
+    "ratio_files": 1,
+    "bytes": 2003361346,
+    "of_bytes": 2003361346,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/core/core.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.253,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/core/acl-2.4.0-1-x86_64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.254994,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "x86_64-extra",
+   "arch": "x86_64",
+   "repo": "extra",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/x86_64/extra",
+   "upstream": {
+    "ok": true,
+    "server": "https://geo.mirror.pkgbuild.com/extra/os/x86_64",
+    "sha256": "ddd498249aec83e8d7eb5ecafa903c5945cf05e3414f4291128f899897fa7547",
+    "files": 15317,
+    "bytes": 112372461972,
+    "newest_builddate": 1796491118,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.135538,
+    "fetched": "2026-12-05T17:55:42Z",
+    "created": "2026-12-05T18:00:35Z",
+    "run": "47550650360",
+    "db_sha256": "ddd498249aec83e8d7eb5ecafa903c5945cf05e3414f4291128f899897fa7547",
+    "files": 15317,
+    "bytes": 112372461972,
+    "newest_builddate": 1796491118
+   },
+   "current": true,
+   "coverage": {
+    "files": 15317,
+    "of_files": 15317,
+    "ratio_files": 1,
+    "bytes": 112372461972,
+    "of_bytes": 112372461972,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 434,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/extra/extra.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.317271,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/extra/0ad-0.28.0-3-x86_64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.139361,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  },
+  {
+   "target": "x86_64-multilib",
+   "arch": "x86_64",
+   "repo": "multilib",
+   "repository": "ghcr.io/nemo-010/mirror-archlinux/x86_64/multilib",
+   "upstream": {
+    "ok": true,
+    "server": "https://geo.mirror.pkgbuild.com/multilib/os/x86_64",
+    "sha256": "41a4f8a61623598bcc32cee04c926f79e5e4e0d0ad756644c06d9334f1df9c38",
+    "files": 184,
+    "bytes": 375754188,
+    "newest_builddate": 1796475329,
+    "tried": [],
+    "error": null
+   },
+   "mirror": {
+    "state": "promoted",
+    "error": null,
+    "manifest_code": 200,
+    "manifest_seconds": 0.13706,
+    "fetched": "2026-12-05T16:35:55Z",
+    "created": "2026-12-05T16:45:15Z",
+    "run": "47542943388",
+    "db_sha256": "41a4f8a61623598bcc32cee04c926f79e5e4e0d0ad756644c06d9334f1df9c38",
+    "files": 184,
+    "bytes": 375754188,
+    "newest_builddate": 1796475329
+   },
+   "current": true,
+   "coverage": {
+    "files": 184,
+    "of_files": 184,
+    "ratio_files": 1,
+    "bytes": 375754188,
+    "of_bytes": 375754188,
+    "ratio_bytes": 1,
+    "missing": 0,
+    "missing_names": []
+   },
+   "age_seconds": 5221,
+   "lag_seconds": 0,
+   "worker": {
+    "db": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/multilib/multilib.db",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.259682,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    },
+    "package": {
+     "url": "https://ghcr.mirror.archlinux.pkgforge.dev/x86_64/multilib/cmucl-21e-1-x86_64.pkg.tar.zst",
+     "code": 302,
+     "expect": 302,
+     "seconds": 0.151826,
+     "location": "pkg-containers.githubusercontent.com",
+     "ok": true,
+     "error": null
+    }
+   }
+  }
+ ]
+}
