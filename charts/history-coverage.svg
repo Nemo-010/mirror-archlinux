@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" role="img" aria-labelledby="title desc">
+<title id="title">Coverage, last 30 days</title>
+<desc id="desc">Share of upstream files in the mirror per architecture over time. A repository that a run could not read counts with its last measured files. With more than 2 days of history, one point per 6 hours, the last value of each.</desc>
+<style>.bg{fill:#fcfcfb;stroke:rgba(11,11,11,.10)}text{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif}.tt{font-size:16px;font-weight:600;fill:#0b0b0b}.hd{font-size:30px;font-weight:600;fill:#0b0b0b}.sub{font-size:13px;fill:#52514e}.lb{font-size:12px;fill:#0b0b0b}.gr{font-size:12px;font-weight:600;fill:#52514e;paint-order:stroke;stroke:#fcfcfb;stroke-width:5px;stroke-linejoin:round}.vl{font-size:12px;fill:#0b0b0b;font-variant-numeric:tabular-nums}.mu{fill:#6f6e69}.lg{font-size:12px;fill:#52514e}.tk{font-size:11px;fill:#6f6e69;font-variant-numeric:tabular-nums}.ax{font-size:12px;fill:#52514e}.note{font-size:13px;fill:#6f6e69}.grid{stroke:#e9e8e3;stroke-width:1}.base{stroke:#c3c2b7;stroke-width:1}.ref{stroke:#7d7b75;stroke-width:1}.lead{stroke:#c3c2b7;stroke-width:1;fill:none}.track{fill:#ebeae5}.ring{stroke:#fcfcfb;stroke-width:2}.cut{stroke:#fcfcfb;stroke-width:2}.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.hollow{fill:none;stroke:#898781;stroke-width:1.5}.s1{fill:#2a78d6}.l1{stroke:#2a78d6}.s2{fill:#eb6834}.l2{stroke:#eb6834}.s3{fill:#1baf7a}.l3{stroke:#1baf7a}.s4{fill:#eda100}.l4{stroke:#eda100}.s5{fill:#e87ba4}.l5{stroke:#e87ba4}.s6{fill:#008300}.l6{stroke:#008300}.s7{fill:#4a3aa7}.l7{stroke:#4a3aa7}.s8{fill:#e34948}.l8{stroke:#e34948}.s0{fill:#a3a29c}.l0{stroke:#a3a29c}.st-good{fill:#0ca30c}.st-warning{fill:#fab219}.st-critical{fill:#d03b3b}.st-none{fill:#898781}.st-unknown{fill:#898781}@media (prefers-color-scheme:dark){.bg{fill:#1a1a19;stroke:rgba(255,255,255,.10)}.tt,.hd,.lb,.vl{fill:#ffffff}.sub,.gr,.ax,.lg{fill:#c3c2b7}.tk,.note,.mu{fill:#9a9890}.grid{stroke:#2a2a28}.base,.lead{stroke:#3d3d3a}.ref{stroke:#9a9890}.track{fill:#2e2e2c}.ring,.cut,.gr{stroke:#1a1a19}.s1{fill:#3987e5}.l1{stroke:#3987e5}.s2{fill:#d95926}.l2{stroke:#d95926}.s3{fill:#199e70}.l3{stroke:#199e70}.s4{fill:#c98500}.l4{stroke:#c98500}.s5{fill:#d55181}.l5{stroke:#d55181}.s6{fill:#008300}.l6{stroke:#008300}.s7{fill:#9085e9}.l7{stroke:#9085e9}.s8{fill:#e66767}.l8{stroke:#e66767}.s0{fill:#6b6a65}.l0{stroke:#6b6a65}}</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="401" rx="12"/>
+<text x="24.0" y="40.0" class="tt">Coverage, last 30 days</text>
+<text x="24.0" y="82.0" class="hd">93.2%</text>
+<text x="131.1" y="64.0" class="sub">of upstream files in the mirror now, in 15 of 21 repositories. One line per architecture, last 30</text>
+<text x="131.1" y="81.0" class="sub">days.</text>
+<path d="M23.0 108.0h12" class="line l1"/>
+<text x="40.0" y="112.0" class="lg">x86_64</text>
+<path d="M97.8 108.0h12" class="line l2"/>
+<text x="114.8" y="112.0" class="lg">aarch64</text>
+<path d="M178.1 108.0h12" class="line l3"/>
+<text x="195.1" y="112.0" class="lg">armv7h</text>
+<path d="M255.3 108.0h12" class="line l4"/>
+<text x="272.3" y="112.0" class="lg">loong64</text>
+<path d="M332.8 108.0h12" class="line l5"/>
+<text x="349.8" y="112.0" class="lg">riscv64</text>
+<path d="M70.0 338.0H634.2" class="base"/>
+<text x="62.0" y="342.0" class="tk" text-anchor="end">0%</text>
+<path d="M70.0 288.0H634.2" class="grid"/>
+<text x="62.0" y="292.0" class="tk" text-anchor="end">25%</text>
+<path d="M70.0 238.0H634.2" class="grid"/>
+<text x="62.0" y="242.0" class="tk" text-anchor="end">50%</text>
+<path d="M70.0 188.0H634.2" class="grid"/>
+<text x="62.0" y="192.0" class="tk" text-anchor="end">75%</text>
+<path d="M70.0 138.0H634.2" class="grid"/>
+<text x="62.0" y="142.0" class="tk" text-anchor="end">100%</text>
+<path d="M136.4 338.0v4" class="base"/>
+<text x="136.4" y="356.0" class="tk" text-anchor="middle">Nov 23</text>
+<path d="M230.7 338.0v4" class="base"/>
+<text x="230.7" y="356.0" class="tk" text-anchor="middle">Nov 28</text>
+<path d="M325.1 338.0v4" class="base"/>
+<text x="325.1" y="356.0" class="tk" text-anchor="middle">Dec 3</text>
+<path d="M419.4 338.0v4" class="base"/>
+<text x="419.4" y="356.0" class="tk" text-anchor="middle">Dec 8</text>
+<path d="M513.8 338.0v4" class="base"/>
+<text x="513.8" y="356.0" class="tk" text-anchor="middle">Dec 13</text>
+<path d="M608.1 338.0v4" class="base"/>
+<text x="608.1" y="356.0" class="tk" text-anchor="middle">Dec 18</text>
+<path d="M70.1 138.0L74.3 138.0L77.4 138.1L81.9 138.0L88.9 138.0L92.8 138.0L95.7 138.0L100.5 138.0L107.3 138.0L111.6 138.1L115.9 138.1L119.6 138.0L126.5 138.0L130.0 138.0L136.3 138.4L137.8 138.0L143.0 138.0L146.3 138.0L152.6 138.1L159.2 138.3L168.2 138.1L174.0 139.2L175.0 138.3L182.4 139.5L190.0 138.3L195.9 138.0L206.3 138.0L210.9 138.0L215.5 140.7L225.8 138.0L229.9 138.1L234.6 138.0L240.2 138.0L243.7 138.0L247.9 138.2L252.2 138.0L259.0 138.0L262.7 138.0L266.1 138.0L270.8 138.0L279.9 138.1L284.7 138.0L291.9 138.0L310.2 138.1L323.8 138.0L326.8 138.0L332.6 138.0L342.4 138.1L347.3 138.0L352.9 138.0L355.6 138.0L361.7 138.0L365.0 138.0L371.6 138.6L376.0 138.0L381.7 138.3L382.7 138.0L389.1 139.0L395.8 138.0L396.0 138.0L401.1 138.0L407.6 138.3L418.9 138.1L428.1 138.0L438.0 138.0L447.2 138.0L455.5 138.0L459.7 138.0L465.1 138.0L471.4 138.0L479.1 138.3L483.3 138.0L493.0 138.0L496.9 138.1L504.1 138.0L513.3 138.0L516.4 138.1L519.7 138.0L532.0 138.0L533.3 138.0L539.2 138.0L547.7 138.2L556.0 138.0L563.8 138.7L571.8 138.0L577.2 138.0L580.6 138.0L587.6 143.4L591.5 138.0L597.6 150.9L603.4 138.0L606.9 138.0L612.4 138.0L613.8 138.2L619.4 138.5L626.2 139.2L629.1 138.1L634.2 138.0" class="line l1"><title>x86_64</title></path>
+<path d="M70.1 172.5L74.3 172.6L77.4 172.7L81.9 173.9L88.9 173.9L92.8 173.9L95.7 175.0L100.5 175.1L107.3 175.1L111.6 175.2L115.9 175.2L119.6 175.7L126.5 175.7L130.0 175.7L136.3 176.6L137.8 176.7L143.0 176.8L146.3 176.8L152.6 177.2L159.2 177.8L168.2 177.9L174.0 177.9L175.0 177.9L182.4 177.9L190.0 179.0L195.9 179.0L206.3 181.7L210.9 182.1L215.5 182.1L225.8 182.4L229.9 182.6L234.6 182.7L240.2 182.7L243.7 182.7L247.9 183.1L252.2 183.4L259.0 183.5L262.7 183.7L266.1 183.8L270.8 183.9L279.9 184.5L284.7 184.5L291.9 184.9L310.2 186.4L323.8 186.9L326.8 187.0L332.6 187.1L342.4 188.8L347.3 189.1L352.9 189.2L355.6 189.2L361.7 189.6L365.0 190.3L371.6 190.5L376.0 190.6L381.7 190.9L382.7 190.9L389.1 190.9L395.8 191.1L396.0 191.1L401.1 191.3L407.6 191.4L418.9 191.6L428.1 191.6L438.0 191.6L447.2 191.6L455.5 191.6L459.7 138.0L465.1 138.0L471.4 138.0L479.1 138.5L483.3 138.0L493.0 138.0L496.9 138.0L504.1 138.0L513.3 138.0L516.4 138.1L519.7 138.0L532.0 138.0L533.3 138.0L539.2 138.0L547.7 138.0L556.0 138.1L563.8 138.0L571.8 138.0L577.2 138.0L580.6 138.0L587.6 138.0L591.5 138.0L597.6 138.0L603.4 138.0L606.9 138.0L612.4 138.0L613.8 138.0L619.4 138.0L626.2 138.0L629.1 138.0L634.2 138.0" class="line l2"><title>aarch64</title></path>
+<path d="M70.1 170.3L74.3 170.4L77.4 170.4L81.9 170.4L88.9 170.4L92.8 172.9L95.7 173.0L100.5 173.4L107.3 173.4L111.6 173.5L115.9 173.5L119.6 173.9L126.5 173.9L130.0 173.9L136.3 174.7L137.8 174.8L143.0 174.8L146.3 174.8L152.6 175.3L159.2 175.8L168.2 175.9L174.0 176.1L175.0 176.1L182.4 176.4L190.0 176.4L195.9 176.4L206.3 178.3L210.9 179.1L215.5 179.1L225.8 179.3L229.9 179.4L234.6 179.7L240.2 179.7L243.7 179.7L247.9 180.0L252.2 180.3L259.0 180.4L262.7 180.5L266.1 180.7L270.8 180.7L279.9 181.1L284.7 181.1L291.9 181.5L310.2 182.9L323.8 183.4L326.8 183.4L332.6 183.6L342.4 184.1L347.3 184.2L352.9 184.3L355.6 184.3L361.7 184.3L365.0 185.3L371.6 185.5L376.0 185.7L381.7 185.8L382.7 185.8L389.1 185.9L395.8 186.0L396.0 186.0L401.1 186.2L407.6 186.3L418.9 186.5L428.1 186.5L438.0 138.0L447.2 138.0L455.5 138.0L459.7 138.0L465.1 138.0L471.4 138.0L479.1 138.4L483.3 138.0L493.0 138.0L496.9 138.0L504.1 138.0L513.3 138.0L516.4 138.1L519.7 138.0L532.0 138.0L533.3 138.0L539.2 138.0L547.7 138.0L556.0 138.4L563.8 138.0L571.8 138.0L577.2 138.0L580.6 138.0L587.6 138.0L591.5 138.0L597.6 138.0L603.4 138.0L606.9 138.0L612.4 138.0L613.8 138.0L619.4 138.0L626.2 138.0L629.1 138.0L634.2 138.0" class="line l3"><title>armv7h</title></path>
+<path d="M70.1 161.8L74.3 161.8L77.4 161.8L81.9 161.8L88.9 170.9L92.8 170.9L95.7 170.9L100.5 170.9L107.3 170.9L111.6 174.2L115.9 174.9L119.6 174.9L126.5 175.6L130.0 175.9L136.3 175.9L137.8 175.9L143.0 176.5L146.3 176.5L152.6 176.9L159.2 176.9L168.2 177.8L174.0 178.0L175.0 178.0L182.4 178.4L190.0 178.7L195.9 178.7L206.3 179.8L210.9 179.8L215.5 181.5L225.8 182.1L229.9 182.1L234.6 182.3L240.2 182.8L243.7 182.9L247.9 182.9L252.2 182.9L259.0 183.4L262.7 183.5L266.1 183.5L270.8 183.5L279.9 184.4L284.7 184.8L291.9 184.8L310.2 185.2L323.8 186.2L326.8 186.2L332.6 186.2L342.4 186.7L347.3 188.5L352.9 188.8L355.6 188.8L361.7 188.8L365.0 188.8L371.6 189.2L376.0 189.2L381.7 189.2L382.7 190.7L389.1 191.4L395.8 191.3L396.0 191.3L401.1 191.3L407.6 191.4L418.9 192.0L428.1 192.0L438.0 192.6L447.2 192.6L455.5 193.9L459.7 193.9L465.1 193.9L471.4 194.5L479.1 194.5L483.3 195.0L493.0 195.0L496.9 195.2L504.1 195.2L513.3 199.2L516.4 199.2L519.7 199.2L532.0 199.7L533.3 199.7L539.2 199.8L547.7 200.3L556.0 200.7L563.8 201.1L571.8 201.2L577.2 201.2L580.6 201.2L587.6 201.2L591.5 201.7L597.6 201.7L603.4 201.7L606.9 203.4L612.4 203.4L613.8 203.4L619.4 203.4L626.2 203.9L629.1 203.8L634.2 204.4" class="line l4"><title>loong64</title></path>
+<path d="M70.1 138.0L74.3 138.0L77.4 138.0L81.9 138.0L88.9 138.0L92.8 138.0L95.7 138.0L100.5 138.0L107.3 138.0L111.6 138.1L115.9 138.0L119.6 138.2L126.5 138.0L130.0 138.0L136.3 138.2L137.8 138.0L143.0 138.0L146.3 138.0L152.6 138.0L159.2 138.0L168.2 138.0L174.0 138.4L175.0 138.1L182.4 138.0L190.0 138.0L195.9 138.0L206.3 138.0L210.9 138.0L215.5 138.1L225.8 138.0L229.9 138.0L234.6 138.0L240.2 138.0L243.7 138.0L247.9 138.0L252.2 138.0L259.0 138.0L262.7 138.0L266.1 138.0L270.8 138.2L279.9 138.0L284.7 138.0L291.9 138.0L310.2 138.0L323.8 139.0L326.8 138.0L332.6 138.0L342.4 138.0L347.3 138.0L352.9 138.0L355.6 138.0L361.7 138.0L365.0 138.1L371.6 138.0L376.0 138.1L381.7 138.7L382.7 138.0L389.1 138.0L395.8 138.0L396.0 138.0L401.1 138.0L407.6 138.1L418.9 138.1L428.1 138.0L438.0 138.0L447.2 138.0L455.5 138.0L459.7 138.0L465.1 138.0L471.4 138.0L479.1 138.0L483.3 138.0L493.0 138.0L496.9 138.1L504.1 138.0L513.3 138.0L516.4 138.0L519.7 138.0L532.0 138.0L533.3 138.0L539.2 138.0L547.7 138.0L556.0 138.0L563.8 138.0L571.8 138.6L577.2 138.0L580.6 138.0L587.6 139.6L591.5 138.0L597.6 138.0L603.4 138.0L606.9 138.2L612.4 138.0L613.8 138.0L619.4 138.0L626.2 138.8L629.1 138.0L634.2 138.0" class="line l5"><title>riscv64</title></path>
+<path d="M640.2 138.0L646.2 153.0" class="lead"/>
+<path d="M640.2 138.0L646.2 168.0" class="lead"/>
+<path d="M640.2 138.0L646.2 183.0" class="lead"/>
+<circle cx="634.2" cy="138.0" r="4" class="s2 ring"><title>aarch64 100%</title></circle>
+<text x="650.2" y="142.0" class="vl">aarch64<tspan class="mu" dx="5">100%</tspan></text>
+<circle cx="634.2" cy="138.0" r="4" class="s3 ring"><title>armv7h 100%</title></circle>
+<text x="650.2" y="157.0" class="vl">armv7h<tspan class="mu" dx="5">100%</tspan></text>
+<circle cx="634.2" cy="138.0" r="4" class="s5 ring"><title>riscv64 100%</title></circle>
+<text x="650.2" y="172.0" class="vl">riscv64<tspan class="mu" dx="5">100%</tspan></text>
+<circle cx="634.2" cy="138.0" r="4" class="s1 ring"><title>x86_64 100%</title></circle>
+<text x="650.2" y="187.0" class="vl">x86_64<tspan class="mu" dx="5">100%</tspan></text>
+<circle cx="634.2" cy="204.4" r="4" class="s4 ring"><title>loong64 66.8%</title></circle>
+<text x="650.2" y="208.4" class="vl">loong64<tspan class="mu" dx="5">66.8%</tspan></text>
+<text x="352.1" y="380.0" class="ax" text-anchor="middle">Time, UTC</text>
+<text class="ax" text-anchor="middle" transform="translate(30.0 238.0) rotate(-90)">Share of upstream files</text>
+</svg>

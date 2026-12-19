@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="392" viewBox="0 0 420 392" role="img" aria-labelledby="title desc">
+<title id="title">Snapshot age, last 30 days</title>
+<desc id="desc">Age of the oldest promoted snapshot per architecture over time, on a log scale, against the sync interval. With more than 2 days of history, one point per 6 hours, the largest of each.</desc>
+<style>.bg{fill:#fcfcfb;stroke:rgba(11,11,11,.10)}text{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif}.tt{font-size:16px;font-weight:600;fill:#0b0b0b}.hd{font-size:30px;font-weight:600;fill:#0b0b0b}.sub{font-size:13px;fill:#52514e}.lb{font-size:12px;fill:#0b0b0b}.gr{font-size:12px;font-weight:600;fill:#52514e;paint-order:stroke;stroke:#fcfcfb;stroke-width:5px;stroke-linejoin:round}.vl{font-size:12px;fill:#0b0b0b;font-variant-numeric:tabular-nums}.mu{fill:#6f6e69}.lg{font-size:12px;fill:#52514e}.tk{font-size:11px;fill:#6f6e69;font-variant-numeric:tabular-nums}.ax{font-size:12px;fill:#52514e}.note{font-size:13px;fill:#6f6e69}.grid{stroke:#e9e8e3;stroke-width:1}.base{stroke:#c3c2b7;stroke-width:1}.ref{stroke:#7d7b75;stroke-width:1}.lead{stroke:#c3c2b7;stroke-width:1;fill:none}.track{fill:#ebeae5}.ring{stroke:#fcfcfb;stroke-width:2}.cut{stroke:#fcfcfb;stroke-width:2}.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.hollow{fill:none;stroke:#898781;stroke-width:1.5}.s1{fill:#2a78d6}.l1{stroke:#2a78d6}.s2{fill:#eb6834}.l2{stroke:#eb6834}.s3{fill:#1baf7a}.l3{stroke:#1baf7a}.s4{fill:#eda100}.l4{stroke:#eda100}.s5{fill:#e87ba4}.l5{stroke:#e87ba4}.s6{fill:#008300}.l6{stroke:#008300}.s7{fill:#4a3aa7}.l7{stroke:#4a3aa7}.s8{fill:#e34948}.l8{stroke:#e34948}.s0{fill:#a3a29c}.l0{stroke:#a3a29c}.st-good{fill:#0ca30c}.st-warning{fill:#fab219}.st-critical{fill:#d03b3b}.st-none{fill:#898781}.st-unknown{fill:#898781}@media (prefers-color-scheme:dark){.bg{fill:#1a1a19;stroke:rgba(255,255,255,.10)}.tt,.hd,.lb,.vl{fill:#ffffff}.sub,.gr,.ax,.lg{fill:#c3c2b7}.tk,.note,.mu{fill:#9a9890}.grid{stroke:#2a2a28}.base,.lead{stroke:#3d3d3a}.ref{stroke:#9a9890}.track{fill:#2e2e2c}.ring,.cut,.gr{stroke:#1a1a19}.s1{fill:#3987e5}.l1{stroke:#3987e5}.s2{fill:#d95926}.l2{stroke:#d95926}.s3{fill:#199e70}.l3{stroke:#199e70}.s4{fill:#c98500}.l4{stroke:#c98500}.s5{fill:#d55181}.l5{stroke:#d55181}.s6{fill:#008300}.l6{stroke:#008300}.s7{fill:#9085e9}.l7{stroke:#9085e9}.s8{fill:#e66767}.l8{stroke:#e66767}.s0{fill:#6b6a65}.l0{stroke:#6b6a65}}</style>
+<rect class="bg" x="0.5" y="0.5" width="419" height="391" rx="12"/>
+<text x="24.0" y="40.0" class="tt">Snapshot age, last 30 days</text>
+<text x="24.0" y="82.0" class="hd">36.7 d</text>
+<text x="130.4" y="64.0" class="sub">oldest snapshot now. One line per</text>
+<text x="130.4" y="81.0" class="sub">architecture, last 30 days, log scale.</text>
+<path d="M23.0 108.0h12" class="line l1"/>
+<text x="40.0" y="112.0" class="lg">x86_64</text>
+<path d="M97.8 108.0h12" class="line l2"/>
+<text x="114.8" y="112.0" class="lg">aarch64</text>
+<path d="M178.1 108.0h12" class="line l3"/>
+<text x="195.1" y="112.0" class="lg">armv7h</text>
+<path d="M255.3 108.0h12" class="line l4"/>
+<text x="272.3" y="112.0" class="lg">loong64</text>
+<path d="M332.8 108.0h12" class="line l5"/>
+<text x="349.8" y="112.0" class="lg">riscv64</text>
+<path d="M23.0 128.0h12" class="line ref"/>
+<text x="40.0" y="132.0" class="lg">sync every 3 h</text>
+<path d="M70.0 328.0H291.5" class="base"/>
+<text x="62.0" y="332.0" class="tk" text-anchor="end">30 min</text>
+<path d="M70.0 286.1H291.5" class="grid"/>
+<text x="62.0" y="290.1" class="tk" text-anchor="end">3 h</text>
+<path d="M70.0 253.7H291.5" class="grid"/>
+<text x="62.0" y="257.7" class="tk" text-anchor="end">12 h</text>
+<path d="M70.0 211.8H291.5" class="grid"/>
+<text x="62.0" y="215.8" class="tk" text-anchor="end">3 d</text>
+<path d="M70.0 158.0H291.5" class="grid"/>
+<text x="62.0" y="162.0" class="tk" text-anchor="end">30 d</text>
+<path d="M96.1 328.0v4" class="base"/>
+<text x="96.1" y="346.0" class="tk" text-anchor="middle">Nov 23</text>
+<path d="M170.2 328.0v4" class="base"/>
+<text x="170.2" y="346.0" class="tk" text-anchor="middle">Dec 3</text>
+<path d="M244.2 328.0v4" class="base"/>
+<text x="244.2" y="346.0" class="tk" text-anchor="middle">Dec 13</text>
+<path d="M70.0 286.1H291.5" class="ref"/>
+<path d="M70.1 248.1L71.7 241.4L72.9 281.2L74.7 269.4L77.4 248.3L78.9 241.9L80.1 262.3L82.0 269.3L84.7 248.6L86.3 241.5L88.0 235.8L89.5 231.9L92.2 226.0L93.5 223.6L96.0 250.9L96.6 296.9L98.7 261.6L99.9 252.4L102.4 240.9L105.0 235.3L108.6 230.6L110.8 225.8L111.2 225.1L114.1 220.2L117.1 216.1L119.4 213.4L123.5 209.2L125.3 207.6L127.1 206.8L131.2 246.9L132.8 240.3L134.6 236.0L136.8 243.8L138.2 238.6L139.9 233.7L141.5 229.6L144.2 224.3L145.7 227.2L147.0 224.6L148.8 221.6L152.4 235.1L154.3 230.3L157.1 234.6L164.3 222.4L169.7 239.9L170.8 278.6L173.1 254.7L177.0 237.6L178.9 232.1L181.1 227.3L182.2 232.7L184.5 227.3L185.8 224.8L188.4 220.5L190.2 218.1L192.4 265.0L192.8 261.3L195.3 245.7L197.9 237.5L198.0 299.8L200.0 263.0L202.6 246.4L207.0 233.6L210.6 228.8L214.5 223.5L218.1 254.0L221.4 239.3L223.0 272.0L225.1 253.3L227.6 263.0L230.6 258.3L232.3 248.0L236.1 234.2L237.6 230.4L240.4 224.7L244.1 235.6L245.3 232.4L246.6 229.3L251.4 220.4L251.9 219.7L254.2 216.5L257.6 212.6L260.8 209.8L263.9 225.4L267.0 257.5L269.1 266.0L270.5 255.1L273.2 260.3L274.8 250.2L277.1 240.8L279.4 248.2L280.8 252.3L283.0 242.0L283.5 240.1L285.7 234.7L288.4 232.9L289.5 230.2L291.5 226.0" class="line l1"><title>x86_64</title></path>
+<path d="M70.1 181.3L71.7 180.9L72.9 180.5L74.7 180.0L77.4 179.3L78.9 178.9L80.1 178.6L82.0 178.2L84.7 177.5L86.3 177.1L88.0 176.7L89.5 176.3L92.2 175.7L93.5 175.4L96.0 174.9L96.6 174.8L98.7 174.3L99.9 174.1L102.4 173.5L105.0 173.0L108.6 172.3L110.8 171.9L111.2 171.8L114.1 171.3L117.1 170.7L119.4 170.3L123.5 169.6L125.3 169.3L127.1 169.0L131.2 168.3L132.8 168.0L134.6 167.7L136.8 167.4L138.2 167.2L139.9 166.9L141.5 166.7L144.2 166.3L145.7 166.0L147.0 165.8L148.8 165.6L152.4 165.1L154.3 164.8L157.1 164.4L164.3 163.4L169.7 162.7L170.8 162.6L173.1 162.3L177.0 161.8L178.9 161.6L181.1 161.3L182.2 161.2L184.5 160.9L185.8 160.7L188.4 160.4L190.2 160.2L192.4 160.0L192.8 159.9L195.3 159.6L197.9 159.3L198.0 159.3L200.0 159.1L202.6 158.8L207.0 158.4L210.6 158.0L214.5 158.0L218.1 158.0L221.4 158.0L223.0 158.0L225.1 159.8L227.6 159.5L230.6 159.2L232.3 159.0L236.1 158.6L237.6 158.5L240.4 158.1L244.1 158.0L245.3 158.0L246.6 158.0L251.4 158.0L251.9 158.0L254.2 158.0L257.6 158.0L260.8 158.0L263.9 158.0L267.0 158.0L269.1 158.0L270.5 158.0L273.2 158.0L274.8 158.0L277.1 158.0L279.4 158.0L280.8 158.0L283.0 158.0L283.5 158.0L285.7 158.0L288.4 158.0L289.5 158.0L291.5 158.0" class="line l2"><title>aarch64</title></path>
+<path d="M70.1 179.0L71.7 178.5L72.9 178.2L74.7 177.8L77.4 177.1L78.9 176.8L80.1 176.5L82.0 176.1L84.7 175.5L86.3 175.1L88.0 174.7L89.5 174.4L92.2 173.8L93.5 173.6L96.0 173.1L96.6 172.9L98.7 172.5L99.9 172.3L102.4 171.8L105.0 171.3L108.6 170.7L110.8 170.3L111.2 170.2L114.1 169.7L117.1 169.2L119.4 168.8L123.5 168.1L125.3 167.8L127.1 167.5L131.2 166.9L132.8 166.7L134.6 166.4L136.8 166.1L138.2 165.8L139.9 165.6L141.5 165.4L144.2 165.0L145.7 164.8L147.0 164.6L148.8 164.3L152.4 163.8L154.3 163.6L157.1 163.2L164.3 162.3L169.7 161.6L170.8 161.5L173.1 161.2L177.0 160.7L178.9 160.5L181.1 160.3L182.2 160.1L184.5 159.9L185.8 159.7L188.4 159.4L190.2 159.2L192.4 159.0L192.8 158.9L195.3 158.7L197.9 158.4L198.0 158.4L200.0 158.2L202.6 158.0L207.0 158.0L210.6 158.0L214.5 158.0L218.1 162.7L221.4 162.3L223.0 162.1L225.1 161.8L227.6 161.5L230.6 161.1L232.3 160.9L236.1 160.5L237.6 160.3L240.4 160.0L244.1 159.6L245.3 159.4L246.6 159.3L251.4 158.8L251.9 158.7L254.2 158.5L257.6 158.1L260.8 158.0L263.9 158.0L267.0 158.0L269.1 158.0L270.5 158.0L273.2 158.0L274.8 158.0L277.1 158.0L279.4 158.0L280.8 158.0L283.0 158.0L283.5 158.0L285.7 158.0L288.4 158.0L289.5 158.0L291.5 158.0" class="line l3"><title>armv7h</title></path>
+<path d="M70.1 205.0L71.7 203.8L72.9 202.9L74.7 201.7L77.4 199.9L78.9 198.9L80.1 198.2L82.0 197.2L84.7 195.7L86.3 194.8L88.0 194.0L89.5 193.3L92.2 192.0L93.5 191.4L96.0 190.4L96.6 190.1L98.7 189.3L99.9 188.8L102.4 187.8L105.0 186.9L108.6 185.6L110.8 184.8L111.2 184.7L114.1 183.8L117.1 182.8L119.4 182.2L123.5 181.0L125.3 180.5L127.1 180.0L131.2 178.9L132.8 178.5L134.6 178.0L136.8 177.5L138.2 177.2L139.9 176.8L141.5 176.4L144.2 175.8L145.7 175.5L147.0 175.2L148.8 174.8L152.4 174.0L154.3 173.6L157.1 173.0L164.3 171.7L169.7 170.7L170.8 170.4L173.1 170.0L177.0 169.4L178.9 169.1L181.1 168.7L182.2 168.5L184.5 168.1L185.8 167.9L188.4 167.5L190.2 167.2L192.4 166.9L192.8 166.8L195.3 166.4L197.9 166.0L198.0 166.0L200.0 165.7L202.6 165.4L207.0 164.7L210.6 164.2L214.5 163.7L218.1 163.2L221.4 162.8L223.0 162.6L225.1 162.3L227.6 162.0L230.6 161.6L232.3 161.4L236.1 161.0L237.6 160.8L240.4 160.5L244.1 160.0L245.3 159.9L246.6 159.7L251.4 159.2L251.9 159.2L254.2 158.9L257.6 158.5L260.8 158.2L263.9 158.0L267.0 158.0L269.1 158.0L270.5 158.0L273.2 158.0L274.8 158.0L277.1 158.0L279.4 158.0L280.8 158.0L283.0 158.0L283.5 158.0L285.7 158.0L288.4 158.0L289.5 158.0L291.5 158.0" class="line l4"><title>loong64</title></path>
+<path d="M70.1 248.1L71.7 241.4L72.9 278.3L74.7 259.2L77.4 259.6L78.9 249.7L80.1 246.2L82.0 274.5L84.7 261.1L86.3 272.0L88.0 255.8L89.5 247.4L92.2 238.1L93.5 272.0L96.0 264.0L96.6 296.9L98.7 261.9L99.9 277.8L102.4 253.1L105.0 240.9L108.6 230.6L110.8 228.8L111.2 307.0L114.1 261.5L117.1 258.5L119.4 260.6L123.5 257.8L125.3 259.1L127.1 247.9L131.2 238.5L132.8 282.2L134.6 263.8L136.8 248.8L138.2 242.6L139.9 236.8L141.5 232.2L144.2 226.3L145.7 223.6L147.0 221.4L148.8 218.6L152.4 214.5L154.3 265.7L157.1 246.4L164.3 228.7L169.7 239.9L170.8 279.3L173.1 264.7L177.0 242.1L178.9 268.6L181.1 265.6L182.2 256.4L184.5 247.4L185.8 247.7L188.4 237.6L190.2 232.8L192.4 269.6L192.8 265.2L195.3 247.6L197.9 237.5L198.0 237.2L200.0 232.1L202.6 260.9L207.0 240.8L210.6 258.3L214.5 255.4L218.1 247.8L221.4 256.3L223.0 246.9L225.1 238.6L227.6 231.5L230.6 225.2L232.3 222.2L236.1 216.8L237.6 283.3L240.4 260.2L244.1 253.8L245.3 247.3L246.6 241.7L251.4 228.2L251.9 227.1L254.2 222.9L257.6 217.9L260.8 256.4L263.9 241.0L267.0 231.9L269.1 266.0L270.5 255.1L273.2 271.9L274.8 261.9L277.1 246.7L279.4 237.9L280.8 233.9L283.0 228.6L283.5 227.5L285.7 224.2L288.4 257.0L289.5 250.1L291.5 241.2" class="line l5"><title>riscv64</title></path>
+<path d="M297.5 158.0L303.5 173.0" class="lead"/>
+<path d="M297.5 158.0L303.5 188.0" class="lead"/>
+<circle cx="291.5" cy="158.0" r="4" class="s2 ring"><title>aarch64 36.7 d</title></circle>
+<text x="307.5" y="162.0" class="vl">aarch64<tspan class="mu" dx="5">36.7 d</tspan></text>
+<circle cx="291.5" cy="158.0" r="4" class="s3 ring"><title>armv7h 34.5 d</title></circle>
+<text x="307.5" y="177.0" class="vl">armv7h<tspan class="mu" dx="5">34.5 d</tspan></text>
+<circle cx="291.5" cy="158.0" r="4" class="s4 ring"><title>loong64 33.9 d</title></circle>
+<text x="307.5" y="192.0" class="vl">loong64<tspan class="mu" dx="5">33.9 d</tspan></text>
+<circle cx="291.5" cy="226.0" r="4" class="s1 ring"><title>x86_64 39.3 h</title></circle>
+<text x="307.5" y="230.0" class="vl">x86_64<tspan class="mu" dx="5">39.3 h</tspan></text>
+<circle cx="291.5" cy="241.2" r="4" class="s5 ring"><title>riscv64 20.5 h</title></circle>
+<text x="307.5" y="245.2" class="vl">riscv64<tspan class="mu" dx="5">20.5 h</tspan></text>
+<text x="180.8" y="370.0" class="ax" text-anchor="middle">Time, UTC</text>
+<text class="ax" text-anchor="middle" transform="translate(30.0 243.0) rotate(-90)">Age, log scale</text>
+</svg>
